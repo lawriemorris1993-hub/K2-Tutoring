@@ -1,0 +1,6 @@
+{
+  "name": "K2 Home and Online Tutoring",
+  "description": "Expert O-Level & A-Level tutoring in Bulawayo, Zimbabwe and online nationwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
